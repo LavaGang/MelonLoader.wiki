@@ -2,8 +2,7 @@
 
 #### For users
 
-- [TBD] How to install
-
+- [How to install](https://github.com/HerpDerpinstine/MelonLoader/wiki/Installation)
 ---
 
 #### For developers
