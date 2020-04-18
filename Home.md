@@ -18,7 +18,7 @@ What is MelonLoader? MelonLoader is a universal modloader for Unity games (IL2CP
 
 Check out these following pages to get started:
 
-- [TBD] Installation guide
+- [Installation guide](https://github.com/HerpDerpinstine/MelonLoader/wiki/Installation)
 
 For Developers:
 
